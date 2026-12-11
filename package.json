@@ -1,0 +1,27 @@
+{
+  "name": "jolgo-mvp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build && node scripts/build-offline.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test --test-timeout=60000 tests/*.test.mjs",
+    "package": "python3 scripts/package.py",
+    "test:coverage": "node --test --test-timeout=60000 --experimental-test-coverage --test-coverage-include=\"server/{app,store,config,worker}.mjs\" --test-coverage-include=\"shared/*.mjs\" --test-coverage-include=\"src/{lib,offline}.js\" --test-coverage-lines=90 --test-coverage-functions=90 --test-coverage-branches=80 tests/*.test.mjs",
+    "verify": "npm run test:coverage && npm run build"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.90.0",
+    "leaflet": "1.9.4"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  }
+}
