@@ -1,0 +1,850 @@
+/* Consistent reading sizes and contrast across all breakpoints. */
+.favorites-filter {
+  background: #fff;
+  border: 1px solid #dce3d5;
+  border-radius: 30px;
+  padding: 11px 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.favorites-filter.active {
+  background: #e8efdd;
+  border-color: #b6c69a;
+  color: #527034;
+}
+.filters > .category-tabs {
+  min-width: 0;
+}
+.filter-clear {
+  display: none;
+}
+@media (max-width: 760px) {
+  .favorites-filter {
+    margin: 4px 0 10px;
+    font-size: 13px;
+    padding: 9px 13px;
+  }
+  .filters {
+    display: block;
+  }
+}
+:root {
+  --muted: #6d7969;
+}
+.desktop-nav > button {
+  font-size: 14px;
+}
+.compact-select select,
+.demo-pill {
+  font-size: 12px;
+}
+.btn,
+.category-tabs > button,
+.segmented > button {
+  font-size: 14px;
+}
+.btn.small {
+  font-size: 13px;
+}
+.hero-copy > p {
+  font-size: 16px;
+}
+.eyebrow,
+.hero .eyebrow {
+  font-size: 11px;
+}
+.section-heading .eyebrow,
+.page-heading > .eyebrow {
+  font-size: 11px;
+}
+.section-heading p,
+.page-heading p {
+  font-size: 16px;
+  color: #6e7c68;
+}
+.search-input input,
+.search-region select {
+  font-size: 14px;
+}
+.results-caption,
+.demo-caption {
+  font-size: 12px;
+  color: #6e7a65;
+}
+.results-caption > span:last-child {
+  max-width: 540px;
+}
+.location-line {
+  font-size: 12px;
+  color: #6e7b64;
+}
+.location-line svg {
+  width: 13px;
+  height: 13px;
+}
+.card-title {
+  font-size: 19px;
+  min-height: 51px;
+}
+.card-body > p {
+  font-size: 14px;
+  min-height: 48px;
+  color: #6f7a65;
+}
+.card-meta {
+  font-size: 12px;
+  color: #6c7a62;
+  gap: 9px;
+  min-height: 16px;
+}
+.card-meta svg {
+  width: 14px;
+  height: 14px;
+}
+.image-tag,
+.card-price small {
+  font-size: 11px;
+  color: #68755b;
+}
+.card-price {
+  font-size: 17px;
+}
+.add-btn {
+  font-size: 12px;
+}
+.card-bottom {
+  align-items: flex-end;
+}
+.add-btn {
+  padding: 9px;
+}
+.card-picture {
+  height: 205px;
+}
+.safety-promo p {
+  font-size: 14px;
+  color: #d0ddc9;
+}
+.safety-promo .eyebrow {
+  font-size: 11px;
+}
+.safety-promo > .btn {
+  font-size: 14px;
+}
+.footer p,
+.footer button {
+  font-size: 12px;
+  color: #6b7960;
+}
+.save-state {
+  font-size: 12px;
+  color: #687d57;
+}
+.plan-controls label,
+.transport-label {
+  font-size: 13px;
+  color: #667952;
+}
+.plan-controls input,
+.plan-controls select {
+  font-size: 14px;
+}
+.budget-people,
+.budget-categories > div,
+.budget-total > span,
+.budget-each {
+  font-size: 14px;
+}
+.budget-categories span,
+.budget-people,
+.budget-total > span,
+.budget-each,
+.transport-label {
+  color: #697b57;
+}
+.budget-panel > small,
+.budget-note {
+  font-size: 12px;
+  color: #6e7b5b;
+}
+.day-heading > div > span {
+  font-size: 12px;
+  color: #6e7e5e;
+}
+.day-subtotal {
+  font-size: 14px;
+}
+.plan-item-text > button {
+  font-size: 15px;
+}
+.plan-item-text > span {
+  font-size: 12px;
+  color: #6f7f5f;
+}
+.plan-item select {
+  font-size: 12px;
+}
+.plan-item > .select-wrap {
+  width: 105px;
+}
+.add-stop,
+.sample-trip {
+  font-size: 14px;
+  color: #67804d;
+}
+.booking-card-body > p {
+  font-size: 14px;
+  color: #697c54;
+}
+.booking-card-body > small,
+.status-badge {
+  font-size: 12px;
+}
+.booking-buttons .text-button {
+  font-size: 13px;
+}
+.map-sidebar > .segmented > button {
+  font-size: 13px;
+}
+.map-place strong {
+  font-size: 14px;
+}
+.map-place small {
+  font-size: 12px;
+  color: #6e8059;
+}
+.offline-card h3 {
+  font-size: 18px;
+}
+.offline-card p {
+  font-size: 14px;
+  color: #6c7e55;
+}
+.offline-card > .btn {
+  font-size: 13px;
+}
+.map-caption {
+  font-size: 12px;
+  color: #61784e;
+}
+.map-locate {
+  font-size: 12px;
+}
+.map-label {
+  font-size: 10px;
+  color: #6d825b;
+}
+.selected-map-card > div > span,
+.selected-map-card .text-button {
+  font-size: 12px;
+}
+.safety-notice > p {
+  font-size: 14px;
+  color: #697950;
+}
+.form-stack label,
+.form-row label {
+  font-size: 14px;
+  color: #687a52;
+}
+.form-stack input,
+.form-stack select {
+  font-size: 16px;
+}
+.form-stack label > small,
+.form-stack > small,
+.quick-demo > small {
+  font-size: 12px;
+  color: #6e7b59;
+}
+.form-stack > .checkbox-label {
+  font-size: 14px;
+  color: #687752;
+}
+.gps-input {
+  font-size: 14px;
+  color: #667e4e;
+}
+.checkin-status > .eyebrow {
+  font-size: 11px;
+  color: #6c7e56;
+}
+.checkin-status p {
+  font-size: 14px;
+  color: #697b55;
+}
+.countdown > span {
+  font-size: 13px;
+  color: #6c7e55;
+}
+.countdown > .server-state {
+  font-size: 12px;
+  color: #6e7e59;
+}
+.checkin-details > div {
+  font-size: 14px;
+}
+.checkin-details dt {
+  color: #6e7e5a;
+}
+.checkin-details dd {
+  color: #425e30;
+}
+.checkin-details dd small {
+  font-size: 12px;
+  color: #758360;
+}
+.checkin-actions .form-row > .btn {
+  font-size: 13px;
+}
+.checkin-actions > .text-button {
+  font-size: 13px;
+}
+.log-panel > p {
+  font-size: 14px;
+  color: #6c7b56;
+}
+.notification strong {
+  font-size: 14px;
+}
+.notification time,
+.notification p {
+  font-size: 12px;
+  color: #6e7e59;
+}
+.simulated-tag {
+  font-size: 11px;
+  color: #73854f;
+}
+.empty-log p,
+.how-it-works > div {
+  font-size: 14px;
+  color: #697e50;
+}
+.history-panel > div {
+  font-size: 13px;
+}
+.history-panel small {
+  font-size: 12px;
+  color: #6c7f51;
+}
+.events-toolbar > label {
+  font-size: 13px;
+  color: #697d51;
+}
+.events-toolbar input,
+.events-toolbar select {
+  font-size: 14px;
+}
+.event-body > p {
+  font-size: 15px;
+  color: #6d7c55;
+}
+.event-bottom > .btn {
+  font-size: 13px;
+}
+.event-date small {
+  font-size: 12px;
+  color: #718450;
+}
+.event-image > .image-tag {
+  font-size: 11px;
+}
+.empty-state p {
+  font-size: 15px;
+  color: #6c7c54;
+}
+.modal-content > p {
+  font-size: 16px;
+  color: #687b51;
+}
+.modal-content > .detail-subtitle {
+  font-size: 16px;
+}
+.detail-kicker .text-button,
+.pill {
+  font-size: 13px;
+}
+.detail-stats span {
+  font-size: 12px;
+  color: #6a7e50;
+}
+.detail-stats strong {
+  font-size: 14px;
+  color: #496336;
+}
+.notice,
+.notice p,
+.notice strong {
+  font-size: 13px;
+  color: #6b7c53;
+}
+.detail-actions > div > small {
+  font-size: 12px;
+  color: #6f7e59;
+}
+.inline-actions select {
+  font-size: 14px;
+}
+.map-detail-link {
+  font-size: 14px;
+}
+.booking-summary p {
+  font-size: 13px;
+  color: #6e7e56;
+}
+.demo-steps {
+  font-size: 15px;
+  color: #667b4e;
+}
+.credits-list strong {
+  font-size: 13px;
+}
+.credits-list p,
+.credits-list a {
+  font-size: 12px;
+  color: #6a7c51;
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  .desktop-nav {
+    gap: 12px;
+  }
+  .desktop-nav > button {
+    font-size: 12px;
+  }
+  .header-actions {
+    gap: 9px;
+  }
+  .card-title {
+    font-size: 18px;
+  }
+  .card-body > p {
+    font-size: 14px;
+  }
+  .card-picture {
+    height: 180px;
+  }
+  .add-btn span {
+    display: none;
+  }
+  .safety-main .form-row {
+    flex-direction: column;
+  }
+  .trip-layout {
+    grid-template-columns: minmax(0, 1fr) 290px;
+  }
+  .plan-item > .select-wrap {
+    width: 80px;
+  }
+  .plan-item {
+    gap: 8px;
+  }
+  .plan-item-text > button {
+    font-size: 14px;
+  }
+  .map-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .hero-copy > p {
+    font-size: 15px;
+  }
+  .hero .eyebrow {
+    font-size: 10px;
+  }
+  .section-heading p,
+  .page-heading p {
+    font-size: 14px;
+  }
+  .search-input input,
+  .search-region select {
+    font-size: 14px;
+  }
+  .category-tabs > button {
+    font-size: 13px;
+  }
+  .results-caption {
+    font-size: 11px;
+  }
+  .card-title {
+    font-size: 18px;
+    min-height: 50px;
+  }
+  .card-meta {
+    font-size: 11px;
+    flex-wrap: wrap;
+  }
+  .card-price {
+    font-size: 16px;
+  }
+  .card-price small {
+    font-size: 10px;
+  }
+  .card-body > p {
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .card-picture {
+    height: 190px;
+  }
+  .card-body {
+    padding: 15px;
+  }
+  .safety-promo > .btn {
+    font-size: 13px;
+  }
+  .safety-promo p {
+    font-size: 14px;
+  }
+  .mobile-nav > button {
+    font-size: 11px;
+  }
+  .mobile-nav {
+    height: 76px;
+  }
+  .footer p,
+  .footer button {
+    font-size: 12px;
+  }
+  .tabs-row {
+    flex-wrap: wrap;
+  }
+  .save-state {
+    font-size: 11px;
+    max-width: none;
+  }
+  .plan-item-text > span {
+    font-size: 12px;
+  }
+  .map-caption {
+    font-size: 11px;
+  }
+  .map-locate {
+    font-size: 12px;
+  }
+  .events-toolbar > .text-button {
+    font-size: 12px;
+  }
+  .event-body > p {
+    font-size: 14px;
+  }
+  .demo-caption {
+    font-size: 12px;
+  }
+  .modal-content > p {
+    font-size: 15px;
+  }
+  .form-stack input,
+  .form-stack select {
+    font-size: 16px;
+  }
+  .safety-main .form-row {
+    flex-direction: column;
+  }
+  .safety-main .form-row > .btn {
+    min-height: 45px;
+  }
+  .safety-main .checkbox-label {
+    font-size: 13px;
+  }
+  .notice,
+  .notice p {
+    font-size: 12px;
+  }
+  .detail-actions > div > small {
+    max-width: none;
+  }
+  .connection-banner {
+    font-size: 12px;
+  }
+  .hero {
+    min-height: 415px;
+  }
+  .hero-copy {
+    top: 30px;
+  }
+  .hero-copy > p {
+    max-width: 400px;
+  }
+  .hero-location {
+    font-size: 11px;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    min-height: 440px;
+    height: auto;
+  }
+  .hero-image {
+    position: absolute;
+    inset: 0;
+  }
+  .hero-copy {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    padding: 30px 23px 72px;
+  }
+  .hero h1 {
+    font-size: 37px;
+  }
+  .hero-copy > p {
+    font-size: 14px;
+  }
+  .hero .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.7px;
+  }
+  .hero-location {
+    font-size: 10px;
+    bottom: 25px;
+  }
+  .hero-copy > .btn {
+    font-size: 13px;
+  }
+  .search-input input {
+    font-size: 14px;
+  }
+  .search-region select {
+    font-size: 12px;
+  }
+  .searchbar > .btn {
+    font-size: 13px;
+    padding: 10px 18px;
+  }
+  .section-heading .eyebrow,
+  .page-heading > .eyebrow {
+    font-size: 10px;
+  }
+  .results-caption {
+    font-size: 11px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .results-caption > span:last-child {
+    text-align: left;
+    max-width: none;
+  }
+  .category-tabs > button {
+    font-size: 13px;
+  }
+  .card-title {
+    font-size: 16px;
+    min-height: 45px;
+  }
+  .card-body {
+    padding: 13px 11px;
+  }
+  .card-picture {
+    height: 150px;
+  }
+  .location-line {
+    font-size: 10px;
+  }
+  .image-tag {
+    font-size: 10px;
+    padding: 5px 7px;
+    left: 9px;
+  }
+  .card-body > p {
+    font-size: 12px;
+    min-height: 57px;
+  }
+  .card-meta {
+    font-size: 10px;
+    min-height: 29px;
+    align-content: flex-start;
+    gap: 5px;
+  }
+  .card-meta > span {
+    line-height: 1.6;
+  }
+  .card-price {
+    font-size: 14px;
+    white-space: normal;
+  }
+  .card-price small {
+    font-size: 10px;
+  }
+  .add-btn {
+    padding: 9px;
+  }
+  .card-bottom {
+    gap: 5px;
+  }
+  .safety-promo h2 {
+    font-size: 24px;
+  }
+  .safety-promo p {
+    font-size: 14px;
+  }
+  .safety-promo > .btn {
+    font-size: 13px;
+  }
+  .footer p {
+    font-size: 11px;
+  }
+  .footer > div {
+    gap: 15px;
+  }
+  .footer button {
+    font-size: 11px;
+  }
+  .plan-controls label {
+    font-size: 13px;
+  }
+  .plan-controls select,
+  .plan-controls input {
+    font-size: 14px;
+  }
+  .plan-item-text > button {
+    font-size: 13px;
+  }
+  .plan-item-text > span {
+    font-size: 11px;
+  }
+  .plan-item > .select-wrap {
+    width: 78px;
+  }
+  .plan-item select {
+    font-size: 11px;
+  }
+  .sample-trip {
+    font-size: 13px;
+  }
+  .budget-panel > small,
+  .budget-note {
+    font-size: 12px;
+  }
+  .save-state {
+    font-size: 11px;
+    max-width: none;
+    padding-top: 0;
+  }
+  .tabs-row .segmented > button {
+    font-size: 13px;
+  }
+  .day-heading > div > span {
+    font-size: 12px;
+  }
+  .map-caption {
+    font-size: 10px;
+  }
+  .map-locate {
+    font-size: 0;
+  }
+  .selected-map-card > div > span,
+  .selected-map-card .text-button {
+    font-size: 11px;
+  }
+  .safety-notice > p {
+    font-size: 13px;
+  }
+  .form-stack label {
+    font-size: 14px;
+  }
+  .form-stack .checkbox-label {
+    font-size: 13px;
+  }
+  .form-stack .btn {
+    font-size: 14px;
+  }
+  .quick-demo > .btn {
+    font-size: 13px;
+  }
+  .quick-demo > small {
+    font-size: 12px;
+  }
+  .checkin-status p {
+    font-size: 14px;
+  }
+  .checkin-details > div {
+    font-size: 12px;
+  }
+  .checkin-details dd small {
+    font-size: 11px;
+  }
+  .log-panel > p {
+    font-size: 14px;
+  }
+  .notification strong {
+    font-size: 14px;
+  }
+  .notification time {
+    font-size: 12px;
+  }
+  .simulated-tag {
+    font-size: 11px;
+  }
+  .notification p {
+    font-size: 12px;
+  }
+  .how-it-works > div {
+    font-size: 14px;
+  }
+  .events-toolbar > label {
+    font-size: 12px;
+  }
+  .events-toolbar input,
+  .events-toolbar select {
+    font-size: 14px;
+  }
+  .event-body > p {
+    font-size: 15px;
+  }
+  .event-bottom > .btn {
+    font-size: 13px;
+  }
+  .event-date small {
+    font-size: 12px;
+  }
+  .detail-stats {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .detail-stats > div {
+    flex: 1;
+    min-width: 120px;
+  }
+  .detail-stats span {
+    font-size: 12px;
+  }
+  .detail-stats strong {
+    font-size: 14px;
+  }
+  .modal-content > p {
+    font-size: 15px;
+  }
+  .modal-content > .detail-subtitle {
+    font-size: 15px;
+  }
+  .detail-kicker .text-button,
+  .detail-kicker .pill {
+    font-size: 12px;
+  }
+  .detail-actions > .inline-actions {
+    flex-wrap: wrap;
+  }
+  .booking-summary p {
+    font-size: 13px;
+  }
+  .notice,
+  .notice p {
+    font-size: 13px;
+  }
+  .demo-steps {
+    font-size: 14px;
+  }
+  .toast {
+    font-size: 13px;
+  }
+  .empty-state p {
+    font-size: 14px;
+  }
+}
