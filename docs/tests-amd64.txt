@@ -1,0 +1,74 @@
+✔ storage corruption and denied/quota writes do not crash the application (11.952875ms)
+✔ Bishkek date calculations handle midnight, leap days and year rollover (55.354ms)
+✔ currency and day labels are correct in all three languages (7.532ms)
+✔ API client authenticates mutations, surfaces server error codes and network failures (131.412375ms)
+✔ foreground GPS preserves measurement age and precision and handles permission denial (0.576958ms)
+✔ trip export creates a downloadable blob and releases its object URL (5.390667ms)
+✔ offline readiness requires a complete verified pack, and removal clears it (39.43275ms)
+✔ failed offline update preserves previous complete pack; tampered bytes are rejected (10.781334ms)
+✔ offline feature refuses insecure contexts and unavailable downloads (3.006125ms)
+✔ event dates use the Kyrgyz calendar across year and day boundaries (4.669583ms)
+✔ server clock advances ACTIVE → GRACE → OVERDUE without a browser and sends once (56.39175ms)
+✔ return before deadline stops any later overdue event (2.990292ms)
+✔ return after a missed deadline keeps the earlier alert and adds one return event (7.189417ms)
+✔ normal deadlines reject past times, inverted times and more than fourteen days (14.972709ms)
+✔ confirmation and a single active check-in are enforced server-side (3.151917ms)
+✔ cancellation is restricted to ACTIVE (3.515958ms)
+✔ extension creates a new episode and old deadline cannot trigger it (2.758208ms)
+✔ unknown owner and stale version cannot update check-in (1.955125ms)
+✔ last location and measurement time are retained in the alert (2.804625ms)
+✔ check-in deadlines survive closing and reopening the database (33.607292ms)
+✔ booking retries do not duplicate and a changed payload cannot reuse its key (53.782917ms)
+✔ quota is checked for every night; cancellation releases it only once (4.097167ms)
+✔ demo inventories are isolated across sessions (1.501459ms)
+✔ booking validation rejects invalid dates, capacity, past dates and non-bookable places (1.76925ms)
+✔ plan preserves all valid entries and rejects unknown locations or invalid days (3.26675ms)
+✔ budget includes travellers, stays, events and group transport once (0.374208ms)
+✔ every language covers every interface key and every catalog entry (2.145584ms)
+✔ HTTP sessions, isolation, CSRF, validation and private response headers (306.390416ms)
+✔ health checks database and worker; liveness stays available for diagnostics (31.474583ms)
+✔ complete HTTP plan and booking flow preserves session and isolates personal records (145.939166ms)
+✔ API rate limits return a retry hint and do not block health probes (8.208458ms)
+✔ static frontend supports HEAD and routing, refuses secrets and supplies CSP/cache headers (27.587292ms)
+✔ missing frontend returns explicit unavailable status (6.024083ms)
+✔ check-in return is visible through HTTP and reusing a stale version is refused (13.687375ms)
+✔ oversized UTF-8 request is rejected by byte size, never saved (9.951459ms)
+✔ ten-minute reminder fires exactly at boundary once, before overdue (63.829708ms)
+✔ cancellation ends monitoring; terminal and invalid actions cannot mutate records (5.806583ms)
+✔ invalid GPS and extension roll back without changing version or notifications (1.946417ms)
+✔ booking rejection is final and server computes price ignoring supplied totals (55.810958ms)
+✔ plans reject duplicate IDs, excessive groups, malformed values; invalid writes preserve saved data (5.294041ms)
+✔ per-session record limits are enforced (95.542667ms)
+✔ worker health becomes unhealthy on errors, stale progress and stop, and recovers on success (1.00075ms)
+✔ configuration fails early on unsafe malformed values (2.470708ms)
+✔ serial plan writes preserve order and a failed request does not block retry (2.076333ms)
+✔ live WAL backup and offline restore retain plan, booking, deadline and notification deduplication (85.550709ms)
+✔ newer database schemas are refused without downgrading or erasing data (2.851709ms)
+✔ streamed restore handles portable backups and refuses invalid input without losing the database (34.996416ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1466.111876
+ℹ start of coverage report
+ℹ -------------------------------------------------------------------
+ℹ file               | line % | branch % | funcs % | uncovered lines
+ℹ -------------------------------------------------------------------
+ℹ server             |        |          |         | 
+ℹ  app.mjs           |  97.44 |    90.99 |   90.91 | 90-92 224-226
+ℹ  config.mjs        | 100.00 |   100.00 |  100.00 | 
+ℹ  store.mjs         |  99.31 |    96.83 |  100.00 | 65-67
+ℹ  worker.mjs        | 100.00 |   100.00 |  100.00 | 
+ℹ shared             |        |          |         | 
+ℹ  catalog.mjs       | 100.00 |    91.67 |  100.00 | 
+ℹ  serial-writer.mjs | 100.00 |   100.00 |  100.00 | 
+ℹ src                |        |          |         | 
+ℹ  lib.js            | 100.00 |    98.39 |  100.00 | 
+ℹ  offline.js        | 100.00 |    79.41 |  100.00 | 
+ℹ -------------------------------------------------------------------
+ℹ all files          |  99.30 |    93.83 |   98.95 | 
+ℹ -------------------------------------------------------------------
+ℹ end of coverage report

@@ -1,0 +1,17 @@
+{
+  "passed": 9,
+  "checks": [
+    "healthy startup",
+    "non-root, read-only root, dropped capabilities, memory limit",
+    "plan, booking and check-in API",
+    "SIGKILL recovery and durable data",
+    "deadline worker runs without browser or session polling",
+    "container replacement retains data and does not duplicate alert",
+    "live backup and stopped-service restore",
+    "25 parallel catalog requests",
+    "SIGTERM graceful shutdown"
+  ],
+  "durationSeconds": 49,
+  "version": "0.2.0",
+  "nodeImage": "node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4"
+}
